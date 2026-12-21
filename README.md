@@ -5,9 +5,9 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)
-![Brokers](https://img.shields.io/badge/brokers%20covered-40-orange.svg)
+![Brokers](https://img.shields.io/badge/brokers%20covered-49-orange.svg)
 
-Opting out of data brokers is deliberately tedious: 40+ sites, each with its own form, email address, or suppression portal — and half of them quietly re-list you months later. DataBrokerOptOut turns that mess into a tracked workflow you can actually finish.
+Opting out of data brokers is deliberately tedious: 49 sites, each with its own form, email address, or suppression portal — and half of them quietly re-list you months later. DataBrokerOptOut turns that mess into a tracked workflow you can actually finish.
 
 **Design honesty:** this tool does *not* headlessly auto-submit forms. Broker forms use CAPTCHAs, phone verification, and constant layout churn, so "fully automatic" tools silently fail. Instead, DataBrokerOptOut optimizes every second of the human loop: your info lands on the clipboard, the right page opens in your browser, email-based brokers get a fully drafted CCPA/GDPR request in your mail client, and everything is timestamped and scheduled for re-verification.
 
@@ -15,7 +15,7 @@ Opting out of data brokers is deliberately tedious: 40+ sites, each with its own
 
 ## ✨ Features
 
-- **40-broker curated database** (`brokers.json`) — people-search sites, B2B contact scrapers, marketing-data giants (Acxiom, Epsilon), and risk-data brokers (LexisNexis, CoreLogic), each with method, difficulty rating, and re-check interval. Community PRs to extend it are welcome.
+- **49-broker curated database** (`brokers.json`) — people-search sites, B2B contact scrapers, marketing-data giants (Acxiom, Epsilon), and risk-data brokers (LexisNexis, CoreLogic), each with method, difficulty rating, and re-check interval. Community PRs to extend it are welcome.
 - **Auto-fill assist** — one command copies your "info pack" to the clipboard and opens the broker's opt-out page. Email-based brokers get a fully drafted request opened straight in your mail client.
 - **Legal request templates** — CCPA/CPRA, GDPR Article 17, and a generic removal letter, auto-filled from your profile and saved to `data/outbox/` for your records.
 - **GUI** — a tkinter interface (no dependencies) with a sortable broker table, status color-coding, filtering, one-click actions, and a progress bar.
@@ -102,6 +102,12 @@ The CCPA/CPRA (California) and a growing list of state laws (Virginia, Colorado,
 ## 🤝 Contributing
 
 The most valuable PRs update `brokers.json`: fixing dead opt-out URLs, adding brokers, correcting methods. Broker endpoints change constantly — if you hit a 404, you've found a contribution.
+
+The December 2026 state-registry additions were discovered through the
+source-attributed [f*ck data brokers dataset](https://databrokers.dev/), which
+tracks the California, Oregon, and Texas registries. Each endpoint was fetched
+successfully before inclusion, but remains best-effort until someone completes
+the full opt-out flow.
 
 ## 📄 License
 
